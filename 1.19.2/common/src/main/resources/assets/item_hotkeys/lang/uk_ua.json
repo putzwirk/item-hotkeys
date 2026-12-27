@@ -1,0 +1,7 @@
+{
+    "item_hotkeys.bound": "Прив'язано %s до %s",
+    "item_hotkeys.rebound": "Прив'язано %s до %s (було %s)",
+    "item_hotkeys.unbound": "Відв'язано %s від %s",
+    "item_hotkeys.unbound_item": "Гарячу клавішу для %s очищено",
+    "item_hotkeys.key_conflict": "%s вже прив'язано до %s"
+}

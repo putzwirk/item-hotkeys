@@ -1,0 +1,21 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "com.putzwirk.item_hotkeys.mixin",
+    "refmap": "${mod_id}.refmap.json",
+    "compatibilityLevel": "JAVA_17",
+    "mixins": [
+    ],
+    "client": [
+        "AbstractContainerScreenAccessor",
+        "AbstractContainerScreenMixin",
+        "KeyboardHandlerMixin",
+        "MinecraftMixin",
+        "MouseHandlerMixin",
+        "MultiPlayerGameModeMixin"
+    ],
+    "server": [],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
