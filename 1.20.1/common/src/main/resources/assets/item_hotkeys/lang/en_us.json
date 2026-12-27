@@ -1,0 +1,7 @@
+{
+    "item_hotkeys.bound": "Bound %s to %s",
+    "item_hotkeys.rebound": "Bound %s to %s (was %s)",
+    "item_hotkeys.unbound": "Unbound %s from %s",
+    "item_hotkeys.unbound_item": "Cleared the hotkey for %s",
+    "item_hotkeys.key_conflict": "%s is already bound to %s"
+}
