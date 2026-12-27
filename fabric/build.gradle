@@ -1,0 +1,52 @@
+plugins {
+    id 'multiloader-loader'
+    id 'fabric-loom'
+}
+repositories {
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+    }
+}
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.layered {
+        officialMojangMappings()
+        parchment("org.parchmentmc.data:parchment-${parchment_minecraft}:${parchment_version}@zip")
+    }
+    modImplementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.17+1.21.1'
+    modImplementation 'maven.modrinth:trinkets:3.10.0'
+    modImplementation 'maven.modrinth:artifacts:cTss6Iq4'
+    modImplementation files(
+            'libs/cardinal-components-base-6.1.3.jar',
+            'libs/cardinal-components-entity-6.1.3.jar',
+            'libs/core-3.8.0.jar',
+            'libs/expandability-fabric-12.0.0.jar',
+            'libs/toml-3.8.0.jar'
+    )
+}
+
+loom {
+    def aw = project(':common').file("src/main/resources/${mod_id}.accesswidener")
+    if (aw.exists()) {
+        accessWidenerPath.set(aw)
+    }
+    mixin {
+        defaultRefmapName.set("${mod_id}.refmap.json")
+    }
+    runs {
+        client {
+            client()
+            setConfigName('Fabric Client')
+            ideConfigGenerated(true)
+            runDir('runs/client')
+        }
+        server {
+            server()
+            setConfigName('Fabric Server')
+            ideConfigGenerated(true)
+            runDir('runs/server')
+        }
+    }
+}
