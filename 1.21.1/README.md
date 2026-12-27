@@ -31,7 +31,7 @@ Bindable keys include A-Z, F1-F12, numpad keys and symbols, and mouse buttons M3
 ## Installation
 
 1. Install Fabric Loader or NeoForge for Minecraft 1.21.1.
-2. Drop the matching jar from the [Releases](../../releases) page into your `mods` folder.
+2. Drop the matching jar from the [Releases](../releases) page into your `mods` folder.
    - Fabric: `item_hotkeys-fabric-1.21.1-*.jar`
    - NeoForge: `item_hotkeys-neoforge-1.21.1-*.jar`
 3. Optional compatibilities activate automatically when the matching mod is installed:
